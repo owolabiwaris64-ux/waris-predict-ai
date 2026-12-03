@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waris Predict AI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #102b4c;
+  padding: 25px;
+}
+h1 { color: #00e6a0; }
+.container {
+  padding: 25px;
+}
+.card {
+  background: #102b4c;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+input, select, button {
+  width: 90%;
+  padding: 13px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+}
+button {
+  background: #00e6a0;
+  color: #071426;
+  font-weight: bold;
+  cursor: pointer;
+}
+#result {
+  margin-top: 20px;
+  color: #00e6a0;
+  font-size: 18px;
+}
+footer {
+  padding: 20px;
+  color: #aaa;
+}
+</style>
+</head>
+<body><header>
+<h1>WARIS PREDICT AI</h1>
+<p>Your Prediction Hub</p>
+</header><div class="container">
+<div class="card">
+<h2>AI Prediction Center</h2>
+<p>Enter an event to receive a sample prediction.</p><input id="event" type="text" placeholder="Enter event name"><select id="choice">
+<option value="">Select prediction type</option>
+<option>Football</option>
+<option>Basketball</option>
+<option>Other</option>
+</select><button onclick="predict()">Generate Prediction</button>
+
+<div id="result"></div>
+</div>
+</div><footer>
+<p>Waris Predict AI © 2026</p>
+<p>Predictions are for entertainment only and are not guaranteed.</p>
+</footer><script>
+function predict() {
+  const event = document.getElementById("event").value;
+  const type = document.getElementById("choice").value;
+  const result = document.getElementById("result");
+
+  if (!event || !type) {
+    result.innerHTML = "Please enter an event and select a category.";
+    return;
+  }
+
+  result.innerHTML = "Sample prediction generated for: " +
+  event + "<br>Category: " + type +
+  "<br>Real AI analysis is coming soon!";
+}
+</script></body>
+</html>
