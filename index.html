@@ -1,9 +1,15 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Waris Predict AI</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -11,77 +17,103 @@ body {
   color: white;
   text-align: center;
 }
+
 header {
   background: #102b4c;
   padding: 25px;
 }
-h1 { color: #00e6a0; }
-.container {
-  padding: 25px;
+
+h1 {
+  color: #00e6a0;
 }
+
+section {
+  padding: 25px 15px;
+}
+
 .card {
   background: #102b4c;
   padding: 25px;
   border-radius: 15px;
-  max-width: 400px;
+  max-width: 420px;
   margin: 20px auto;
 }
-input, select, button {
-  width: 90%;
-  padding: 13px;
-  margin: 10px;
-  border-radius: 8px;
-  border: none;
+
+.price {
+  font-size: 35px;
+  color: #00e6a0;
+  font-weight: bold;
 }
+
 button {
   background: #00e6a0;
   color: #071426;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
   font-weight: bold;
   cursor: pointer;
 }
-#result {
-  margin-top: 20px;
-  color: #00e6a0;
-  font-size: 18px;
+
+.features {
+  line-height: 2;
+  text-align: left;
 }
+
 footer {
-  padding: 20px;
+  padding: 25px;
   color: #aaa;
 }
 </style>
 </head>
-<body><header>
+
+<body>
+
+<header>
 <h1>WARIS PREDICT AI</h1>
-<p>Your Prediction Hub</p>
-</header><div class="container">
+<p>Your Future, Powered by AI</p>
+</header>
+
+<section>
+<h2>Welcome to Waris Predict</h2>
+<p>Explore AI learning, intelligent analysis
+and prediction technology.</p>
+</section>
+
+<section>
 <div class="card">
-<h2>AI Prediction Center</h2>
-<p>Enter an event to receive a sample prediction.</p><input id="event" type="text" placeholder="Enter event name"><select id="choice">
-<option value="">Select prediction type</option>
-<option>Football</option>
-<option>Basketball</option>
-<option>Other</option>
-</select><button onclick="predict()">Generate Prediction</button>
-
-<div id="result"></div>
+<h2>FREE MEMBERSHIP</h2>
+<p>Explore our basic AI demonstrations.</p>
+<button onclick="alert('Welcome to Waris Predict!')">
+Explore Free
+</button>
 </div>
-</div><footer>
+
+<div class="card">
+<h2>PREMIUM MEMBERSHIP</h2>
+
+<div class="price">₦2,000</div>
+<p>Per month</p>
+
+<ul class="features">
+<li>Advanced AI learning</li>
+<li>Detailed educational analysis</li>
+<li>Premium learning materials</li>
+<li>Exclusive dashboard</li>
+<li>Access to premium tools</li>
+</ul>
+
+<button onclick="alert('Premium membership is coming soon!')">
+Premium Coming Soon
+</button>
+
+</div>
+</section>
+
+<footer>
 <p>Waris Predict AI © 2026</p>
-<p>Predictions are for entertainment only and are not guaranteed.</p>
-</footer><script>
-function predict() {
-  const event = document.getElementById("event").value;
-  const type = document.getElementById("choice").value;
-  const result = document.getElementById("result");
+<p>AI analysis is educational and is not guaranteed.</p>
+</footer>
 
-  if (!event || !type) {
-    result.innerHTML = "Please enter an event and select a category.";
-    return;
-  }
-
-  result.innerHTML = "Sample prediction generated for: " +
-  event + "<br>Category: " + type +
-  "<br>Real AI analysis is coming soon!";
-}
-</script></body>
+</body>
 </html>
